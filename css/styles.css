@@ -372,7 +372,6 @@ text-align:center;
 .footer-description{
     display:flex;
     flex-direction:column;
-    gap:16px;
     margin-right: 120px;
 }
 .footer-links{
@@ -437,6 +436,10 @@ width: 264px;
     box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
     width: 264px;
     height: 40px;
+    font-weight: 400;
+    font-size: 12px;
+        line-height: 2;
+        letter-spacing: 0.04em;
     border-radius: 4px;
     padding: 8px 0 8px 16px;
     margin-top: 16px;
@@ -566,7 +569,7 @@ font-size: 16px;
 line-height: 1.5;
 letter-spacing: 0.02em;
 text-align: center;
-margin-bottom: 8px;
+padding-bottom: 8px;
 }
 
 
